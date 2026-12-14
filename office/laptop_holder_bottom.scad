@@ -1,4 +1,4 @@
-laptop_thickness = 25; //22;
+laptop_thickness = 35; //22;
 
 height = 20;
 length = 20;
