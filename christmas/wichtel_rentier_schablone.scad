@@ -3,7 +3,7 @@
 $fn = 64;
 
 margin = 25;     // seitlicher Rand (quer zur Laufrichtung) zum Daneben-Pudern
-t      = 1.2;    // Plattendicke
+t      = 0.8;    // Plattendicke
 r_c    = 8;      // Eckradius
 
 plate_w = 180;   // Gesamtbreite der Platte
